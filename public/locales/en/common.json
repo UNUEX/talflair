@@ -1,0 +1,162 @@
+{
+  "header": {
+    "title": "Talflair",
+    "description": "From start to success - one path, one system"
+  },
+  "sections": {
+    "directions": {
+      "title": "Artificial Intelligence Directions",
+      "description": "Explore key areas of artificial intelligence that are transforming the world of education and beyond"
+    },
+    "interactiveMenu": {
+      "title": "Interactive Menu",
+      "description": "Explore all platform capabilities through an intuitive circular menu"
+    },
+    "partners": {
+      "title": "Our Partners",
+      "description": "Leading universities in Kazakhstan collaborating with the Júz platform",
+      "additionalInfo": "Over 50 leading universities in Kazakhstan already collaborate with the Júz platform, providing students with access to the best educational programs and career opportunities"
+    },
+    "ecosystem": {
+      "title": "TalFlair Ecosystem",
+      "description": "All tools for your educational and professional growth in one place"
+    },
+    "path": {
+      "title": "Your Path",
+      "subtitle": "FROM STUDENT TO PROFESSIONAL",
+      "description": "Four key stages for building a successful career"
+    },
+    "modules": {
+      "title": "Build your educational ecosystem",
+      "description": "Combine modules according to your goals. Start with what's important to you and add new capabilities as you grow.",
+      "features": {
+        "online": "Online 24/7",
+        "ai": "AI Assistant",
+        "mobile": "Mobile First"
+      }
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "description": "Everything you need to know about the Júz platform",
+      "notFound": "Didn't find the answer you need?",
+      "responseTime": "Average response time:",
+      "cta": {
+        "support": "Contact Support",
+        "docs": "Documentation"
+      }
+    },
+    "future": {
+      "title": "The Future is Here",
+      "description": "Artificial intelligence continues to develop at an incredible pace, opening up new possibilities for humanity.",
+      "cta": "Join the Revolution"
+    }
+  },
+  "tabs": {
+    "machineLearning": {
+      "title": "Machine Learning",
+      "description": "AI that learns from your data"
+    },
+    "neuralNetworks": {
+      "title": "Neural Networks",
+      "description": "Complex systems for complex tasks"
+    },
+    "computerVision": {
+      "title": "Computer Vision",
+      "description": "AI that sees and understands"
+    },
+    "nlp": {
+      "title": "Natural Language Processing",
+      "description": "AI that understands human speech"
+    }
+  },
+  "buttons": {
+    "join": "Join Now",
+    "learnMore": "Learn More",
+    "discover": "Learn More",
+    "addModule": "+"
+  },
+  "features": {
+    "speed": {
+      "title": "SPEED",
+      "description": "Instant loading and maximum system performance. Optimized for working with large volumes of data."
+    },
+    "flexibility": {
+      "title": "FLEXIBILITY",
+      "description": "Personalize the interface, select necessary modules and create the perfect educational environment for your tasks."
+    },
+    "security": {
+      "title": "SECURITY",
+      "description": "Multi-level data protection with modern encryption. Regular backups and access control."
+    },
+    "analytics": {
+      "title": "ANALYTICS",
+      "description": "Detailed progress statistics with AI recommendations. Track successes and optimize learning based on data."
+    }
+  },
+  "universities": {
+    "nu": "NU - Nazarbayev University",
+    "kstu": "Karaganda Technical University named after A. Saghinov",
+    "kimep": "KIMEP University"
+  },
+  "faqs": [
+    {
+      "question": "How to start using?",
+      "answer": "Simply click the 'Start' button on the main page."
+    },
+    {
+      "question": "Is there a mobile version?",
+      "answer": "Yes, our website is optimized for mobile devices."
+    },
+    {
+      "question": "How to contact support?",
+      "answer": "You can write to us at support@example.com."
+    },
+    {
+      "question": "What are the system requirements?",
+      "answer": "Any modern browser with JavaScript support."
+    },
+    {
+      "question": "Is there a free version?",
+      "answer": "Yes, we offer a free plan with basic features."
+    }
+  ],
+  "loading": {
+    "title": "TALFLAIR",
+    "text": "LOADING"
+  },
+  "common": {
+    "emailPlaceholder": "Enter your email",
+    "hero": {
+      "tagline": "«Learn. Grow. Achieve.»",
+      "joinButton": "Join",
+      "learnMoreButton": "Learn More"
+    },
+    "aiTabs": {
+      "machineLearning": {
+        "title": "Machine Learning",
+        "subtitle": "AI that learns from your data",
+        "concepts": "Key Concepts",
+        "applications": "Applications in Talflair"
+      },
+      "neuralNetworks": {
+        "title": "Neural Networks",
+        "subtitle": "Complex systems for complex tasks"
+      },
+      "computerVision": {
+        "title": "Computer Vision",
+        "subtitle": "AI that sees and understands"
+      },
+      "nlp": {
+        "title": "Natural Language Processing",
+        "subtitle": "AI that understands human speech"
+      }
+    },
+    "universityInfo": "One of the leading universities in Kazakhstan providing world-class quality education",
+    "universityCTA": "Learn more",
+    "ecosystem": {
+      "education": "Education",
+      "career": "Career",
+      "community": "Community"
+    }
+  }
+}
