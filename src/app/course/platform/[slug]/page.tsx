@@ -1,4 +1,3 @@
-//D:\Diplom Project\my-project\src\app\course\platform\[slug]
 'use client';
 import React, { useState, useEffect } from 'react';
 import { useParams, useRouter } from 'next/navigation';

@@ -195,7 +195,6 @@ const CommunityPage = () => {
         ownerId: '1',
         ownerType: 'User',
         rules: 'Будьте уважительны к другим участникам. Спам запрещен.',
-        contactEmail: 'contact@techhub-almaty.kz',
         externalLinks: {
           website: 'https://techhub-almaty.kz',
           telegram: 'https://t.me/techhub_almaty'

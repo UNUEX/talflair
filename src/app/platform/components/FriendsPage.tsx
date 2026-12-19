@@ -183,7 +183,7 @@ export default function EnhancedFriendsPage({ isDarkMode = false }: FriendsPageP
       lastActive: 'Just now',
       category: 'close',
       location: 'San Francisco, CA',
-      email: 'emma@example.com'
+      email: ''
     },
     { 
       id: 2, 
@@ -195,7 +195,7 @@ export default function EnhancedFriendsPage({ isDarkMode = false }: FriendsPageP
       lastActive: '2 hours ago',
       category: 'work',
       location: 'New York, NY',
-      email: 'james@example.com'
+      email: ''
     },
     { 
       id: 3, 
@@ -207,7 +207,7 @@ export default function EnhancedFriendsPage({ isDarkMode = false }: FriendsPageP
       lastActive: 'Just now',
       category: 'school',
       location: 'Miami, FL',
-      email: 'sofia@example.com'
+      email: ''
     },
     { 
       id: 4, 
@@ -219,7 +219,7 @@ export default function EnhancedFriendsPage({ isDarkMode = false }: FriendsPageP
       lastActive: '30 min ago',
       category: 'close',
       location: 'Chicago, IL',
-      email: 'marcus@example.com'
+      email: ''
     },
     { 
       id: 5, 
@@ -231,7 +231,7 @@ export default function EnhancedFriendsPage({ isDarkMode = false }: FriendsPageP
       lastActive: '1 day ago',
       category: 'family',
       location: 'Boston, MA',
-      email: 'aisha@example.com'
+      email: ''
     },
     { 
       id: 6, 
@@ -243,7 +243,7 @@ export default function EnhancedFriendsPage({ isDarkMode = false }: FriendsPageP
       lastActive: 'Just now',
       category: 'work',
       location: 'Seattle, WA',
-      email: 'lucas@example.com'
+      email: ''
     }
   ]);
 
@@ -330,7 +330,7 @@ export default function EnhancedFriendsPage({ isDarkMode = false }: FriendsPageP
         category: 'other',
         lastActive: 'Just now',
         location: 'Unknown',
-        email: `${request.username.replace('@', '')}@example.com`
+        email: ''
       };
       setFriends([...friends, newFriend]);
       setFriendRequests(requests.filter(r => r.id !== requestId));

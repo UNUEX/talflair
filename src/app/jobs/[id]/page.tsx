@@ -421,7 +421,7 @@ export default function VacancyPage() {
                         value={formData.email}
                         onChange={handleChange}
                         className="block w-full px-6 py-5 bg-gray-700/50 border border-gray-600 rounded-2xl text-white placeholder-gray-400 focus:ring-2 focus:ring-cyan-500 focus:border-cyan-500 transition-all duration-300 shadow-sm hover:shadow-md focus:shadow-lg focus:shadow-cyan-500/20"
-                        placeholder="example@mail.com"
+                        placeholder="Email"
                       />
                     </motion.div>
 

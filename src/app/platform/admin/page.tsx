@@ -1,4 +1,3 @@
-//C:\Users\Alemh\OneDrive\Документы\Diplom Project\my-project\src\app\platform\admin
 'use client';
 import React, { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';

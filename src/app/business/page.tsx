@@ -869,7 +869,7 @@ const fetchStartups = async () => {
       ],
       minCheck: 1000000,
       maxCheck: 50000000,
-      contactEmail: "partners@sequoiacap.com",
+      contactEmail: "",
       reviewCount: 47
     },
     {
@@ -890,7 +890,7 @@ const fetchStartups = async () => {
       ],
       minCheck: 125000,
       maxCheck: 1000000,
-      contactEmail: "apply@ycombinator.com",
+      contactEmail: "",
       reviewCount: 892
     },
     {
@@ -911,7 +911,7 @@ const fetchStartups = async () => {
       ],
       minCheck: 100000,
       maxCheck: 500000,
-      contactEmail: "info@techstars.com",
+      contactEmail: "",
       reviewCount: 356
     }
   ];

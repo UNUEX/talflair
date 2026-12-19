@@ -1,4 +1,3 @@
-// D:\Diplom Project\my-project\src\app\courses\create\page.tsx
 'use client';
 import React, { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';

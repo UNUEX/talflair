@@ -592,7 +592,7 @@ const CreateCommunityPage = () => {
                   type="email"
                   value={formData.contactEmail}
                   onChange={(e) => setFormData(prev => ({ ...prev, contactEmail: e.target.value }))}
-                  placeholder="contact@example.com"
+                  placeholder="Email"
                   className={`w-full bg-zinc-900 border ${
                     errors.contactEmail ? 'border-red-500' : 'border-yellow-600/30'
                   } rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-yellow-500/50 transition`}

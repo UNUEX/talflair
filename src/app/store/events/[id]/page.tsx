@@ -148,11 +148,9 @@ const [organizer, setOrganizer] = useState<Organizer | null>(null);
       organizerId: {
         _id: 'org1',
         companyName: 'AI Community Kazakhstan',
-        email: 'contact@aikz.kz',
+        email: '',
         type: 'legal'
       },
-      contactEmail: 'contact@aikz.kz',
-      contactPhone: '+7 777 123 4567',
       website: 'https://aikz.kz/hackathon2024',
       partners: ['Microsoft', 'Google', 'NVIDIA', 'Kaspi.kz'],
       registrationStatus: 'open',
@@ -180,10 +178,9 @@ const [organizer, setOrganizer] = useState<Organizer | null>(null);
       organizerId: {
         _id: 'org2',
         companyName: 'Crypto Kazakhstan',
-        email: 'info@cryptokz.kz',
+        email: '',
         type: 'legal'
       },
-      contactEmail: 'info@cryptokz.kz',
       website: 'https://cryptokz.kz',
       partners: ['Binance', 'Ethereum Foundation'],
       registrationStatus: 'open',

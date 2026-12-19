@@ -494,7 +494,7 @@ export default function AuthPage() {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       className="w-full p-3 border border-orange-500/30 rounded-lg bg-gray-800/20 text-white placeholder:text-gray-400 focus:ring-2 focus:ring-orange-400 focus:border-transparent transition-all duration-300 hover:shadow-[0_0_10px_rgba(255,167,38,0.5)]"
-                      placeholder="example@mail.com"
+                      placeholder="Email"
                       required
                     />
                   </motion.div>

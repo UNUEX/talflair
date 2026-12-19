@@ -461,7 +461,7 @@ const CreateTeamPage = () => {
                       value={formData.contactEmail}
                       onChange={(e) => setFormData({...formData, contactEmail: e.target.value})}
                       className="w-full p-3 bg-zinc-900/50 border border-yellow-600/20 rounded-lg text-white placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-yellow-500/50"
-                      placeholder="contact@team.com"
+                      placeholder="Email"
                       required
                     />
                   </div>

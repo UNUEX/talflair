@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { MdEmail, MdPhone, MdLocationOn } from "react-icons/md";
+import { MdLocationOn } from "react-icons/md";
 import { HiArrowRight } from "react-icons/hi";
 import { IoSend } from "react-icons/io5";
 import { FaFacebook, FaTwitter, FaInstagram, FaLinkedin, FaYoutube } from "react-icons/fa";
@@ -69,8 +69,6 @@ export default function FooterEnhanced({
   ];
 
   const contacts = [
-    { icon: <MdEmail className="text-gray-400" />, text: "support@eduhub.com", href: "mailto:support@eduhub.com" },
-    { icon: <MdPhone className="text-gray-400" />, text: "+7 (123) 456-78-90", href: "tel:+71234567890" },
     { icon: <MdLocationOn className="text-gray-400" />, text: "Астана, ул. Есил, 25", href: "https://maps.google.com" }
   ];
 
